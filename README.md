@@ -27,7 +27,6 @@ It currently highlights:
 - Multiplayer Chess
 - Fishing Game (in development)
 - 2D Platformer Game
-- Clark Rubber Foam Calculator
 
 Each project card is designed to show:
 

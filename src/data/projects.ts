@@ -132,25 +132,4 @@ export const projects: PortfolioProject[] = [
       "Focused on practical gameplay iteration, including testing how small physics changes affected difficulty and player feel.",
     ],
   },
-  {
-    id: "foam-calculator",
-    title: "Clark Rubber Quoting Tool",
-    description:
-      "A **mobile-first quoting tool** built for **Clark Rubber staff** to calculate foam product prices **faster and more consistently**.\n\nThe project is designed for **practical in-store use** rather than visual polish. Its main goal is to replace a **slower manual quoting process** with a simple tool that helps staff find prices and prepare customer quotes quickly.",
-    techStack: ["C#", ".NET", "Azure App Service", "CSV Data Lookup"],
-    githubUrl: "https://github.com/CallumWilkinson/Foam_Calculator",
-    liveDemoUrl: "https://foamcalculator.azurewebsites.net/",
-    imageUrl: "/images/foam-calculator.png",
-    imageAlt: "Foam Calculator demo image",
-    engineeringNotes: [
-      "Built with C# and .NET as a practical internal business tool for retail quoting workflows.",
-      "Uses CSV-based product and pricing data lookup to calculate quotes from stored SKU and foam pricing information.",
-      "Replaces a manual, paper-based quoting process with a repeatable calculation workflow.",
-      "Prioritises mobile-first usability so staff can use the tool quickly while serving customers in-store.",
-      "Optimised the user flow around fast input, minimal friction, and clear quote output rather than visual design polish.",
-      "Keeps the pricing logic isolated from the UI so the calculation behaviour can be changed or tested more easily.",
-      "Deployed to Azure App Service so the tool can be accessed from a browser without local installation.",
-      "Demonstrates practical business impact by improving consistency and reducing the time needed to prepare customer quotes.",
-    ],
-  },
 ];
