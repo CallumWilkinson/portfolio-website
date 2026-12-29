@@ -89,6 +89,30 @@ export const projects: PortfolioProject[] = [
     featured: true,
   },
   {
+    id: "fishing-game",
+    title: "Fishing Game",
+    description:
+      "A **mobile-first 3D fishing game** for the browser, currently **in development**. The fishing simulation is finished and tested, covering casting, bites, line tension, and fish fights.\n\nThe **playable version is the next stage**, so there is no demo yet.",
+    techStack: [
+      "TypeScript",
+      "Three.js",
+      "WebGL 2",
+      "Vite",
+      "Vitest",
+      "Playwright",
+    ],
+    githubUrl: "https://github.com/CallumWilkinson/fishing-game",
+    imageUrl: "/images/fishing-game.png",
+    imageAlt: "Greenwood Lake scene from the fishing game",
+    engineeringNotes: [
+      "Keeps the **simulation separate from rendering**, so the same inputs always produce the same result.",
+      "Restores an **interrupted fish fight** exactly where it stopped, without awarding a catch twice.",
+      "Reached **100% simulation coverage and a 95% mutation score** in its latest milestone audit.",
+      "Runs browser tests in **portrait, landscape, and desktop** layouts, including recovery from lost graphics.",
+      "**Built with AI agents** working behind automated quality checks, with my approval required to change those checks.",
+    ],
+  },
+  {
     id: "2d-game-speedyboi",
     title: "2D Platformer Game",
     description:
