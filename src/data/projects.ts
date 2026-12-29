@@ -33,6 +33,35 @@ export const projects: PortfolioProject[] = [
     featured: true,
   },
   {
+    id: "budget-ledger",
+    title: "Budget Ledger",
+    description:
+      "A **private budgeting app** that shows where your money goes from a bank file. There is **no account to make**, and your transactions **never leave your computer**.\n\nThe demo opens with **example money**, so you can look around without adding your own.",
+    techStack: [
+      "C#",
+      ".NET 10",
+      "WebAssembly",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Marten",
+      "Playwright",
+    ],
+    githubUrl: "https://github.com/CallumWilkinson/budget-app",
+    liveDemoUrl: "https://callumwilkinson.github.io/budget-app/",
+    imageUrl: "/images/budget-ledger.png",
+    imageAlt: "Budget Ledger spending and budget screens with example money",
+    engineeringNotes: [
+      "Runs the **C# budgeting rules inside the browser** as WebAssembly, so no server holds anyone's transactions.",
+      "Uses **event sourcing**, so every balance is worked out from saved events and the budget can be viewed as it stood on any day.",
+      "Shares the same Domain and Application code between the browser edition and a **PostgreSQL server edition**, with a test that compares their answers.",
+      "Includes an end-to-end test that adding a bank file **sends nothing over the network**.",
+      "Requires **90% test coverage and an 80% mutation score** on the core money rules before a change can merge.",
+      "**Built with AI agents.** I chose the architecture, testing rules, and quality bar, and Claude Code wrote the code to that design.",
+    ],
+    featured: true,
+  },
+  {
     id: "chess-cs50-v2",
     title: "Multiplayer Chess",
     description:
