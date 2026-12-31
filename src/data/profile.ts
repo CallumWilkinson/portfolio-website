@@ -4,7 +4,7 @@ export const profile: ProfileContent = {
   name: "Callum Wilkinson",
   headline: "Software developer building practical full-stack projects",
   summary:
-    "I build practical software using TypeScript, JavaScript, React, and C#, across multiplayer systems, data platforms, and internal business tools. I focus on clean architecture, readable code, and continuous improvement through testing and iteration.",
+    "I build practical software using TypeScript, JavaScript, React, and C#, across multiplayer systems and data platforms. I focus on clean architecture, readable code, and continuous improvement through testing and iteration.",
   location: "Melbourne, VIC",
   githubUrl: "https://github.com/CallumWilkinson",
   linkedinUrl: "https://www.linkedin.com/in/callumwilkinsondev/",
@@ -24,7 +24,7 @@ export const profile: ProfileContent = {
   aboutTitle: "About",
   aboutParagraphs: [
     "I have a background in accounting and finance and started my career in the superannuation industry before transitioning into software development.",
-    "Over the past few years, I’ve built end-to-end projects across JavaScript, TypeScript, and C#, including multiplayer systems, data platforms, and internal tools.",
+    "Over the past few years, I’ve built end-to-end projects across JavaScript, TypeScript, and C#, including multiplayer systems and data platforms.",
     "This has strengthened my ability to quickly understand unfamiliar problems and take ownership of delivering end-to-end solutions.",
   ],
   contactTitle: "Contact",

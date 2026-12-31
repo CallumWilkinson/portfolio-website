@@ -23,9 +23,10 @@ The projects section is the most important part of the site.
 It currently highlights:
 
 - World of Warcraft Auction House Platform
+- Budget Ledger
 - Multiplayer Chess
+- Fishing Game (in development)
 - 2D Platformer Game
-- Clark Rubber Foam Calculator
 
 Each project card is designed to show:
 
