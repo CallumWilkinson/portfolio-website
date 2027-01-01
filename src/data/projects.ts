@@ -107,6 +107,7 @@ export const projects: PortfolioProject[] = [
     imageAlt: "Greenwood Lake scene from the fishing game",
     engineeringNotes: [
       "Keeps the **simulation separate from rendering**, so the same inputs always produce the same result.",
+      "Animates the lake through a **dawn, day, dusk, and night cycle**, with optional water, wind, and bird sounds **generated in code** instead of recorded.",
       "Restores an **interrupted fish fight** exactly where it stopped, without awarding a catch twice.",
       "Reached **100% simulation coverage and a 95% mutation score** in its latest milestone audit.",
       "Runs browser tests in **portrait, landscape, and desktop** layouts, including recovery from lost graphics.",
