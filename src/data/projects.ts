@@ -55,6 +55,7 @@ export const projects: PortfolioProject[] = [
       "Runs the **C# budgeting rules inside the browser** as WebAssembly, so no server holds anyone's transactions.",
       "Uses **event sourcing**, so every balance is worked out from saved events and the budget can be viewed as it stood on any day.",
       "Shares the same Domain and Application code between the browser edition and a **PostgreSQL server edition**, with a test that compares their answers.",
+      "Wraps the same pages in a small **C# Windows app**, which keeps the whole budget in one file on the computer. It is **not released yet**.",
       "Includes an end-to-end test that adding a bank file **sends nothing over the network**.",
       "Requires **90% test coverage and an 80% mutation score** on the core money rules before a change can merge.",
       "**Built with AI agents.** I chose the architecture, testing rules, and quality bar, and Claude Code wrote the code to that design.",
@@ -106,6 +107,7 @@ export const projects: PortfolioProject[] = [
     imageAlt: "Greenwood Lake scene from the fishing game",
     engineeringNotes: [
       "Keeps the **simulation separate from rendering**, so the same inputs always produce the same result.",
+      "Animates the lake through a **dawn, day, dusk, and night cycle**, with optional water, wind, and bird sounds **generated in code** instead of recorded.",
       "Restores an **interrupted fish fight** exactly where it stopped, without awarding a catch twice.",
       "Reached **100% simulation coverage and a 95% mutation score** in its latest milestone audit.",
       "Runs browser tests in **portrait, landscape, and desktop** layouts, including recovery from lost graphics.",
