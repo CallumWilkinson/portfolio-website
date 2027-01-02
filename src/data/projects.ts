@@ -115,6 +115,7 @@ export const projects: PortfolioProject[] = [
       "Restores an **interrupted fish fight** exactly where it stopped, without awarding a catch twice.",
       "Reached **100% simulation coverage and a 95% mutation score** in its latest milestone audit.",
       "Runs browser tests in **portrait, landscape, and desktop** layouts, including recovery from lost graphics.",
+      "Uses **GitHub Actions** to publish each main build to a separate **GitHub Pages** playtest, only after its tests and quality checks pass.",
       "**Built with AI agents** working behind automated quality checks, with my approval required to change those checks.",
     ],
   },
