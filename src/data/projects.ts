@@ -93,18 +93,22 @@ export const projects: PortfolioProject[] = [
     id: "fishing-game",
     title: "Fishing Game",
     description:
-      "A **mobile-first 3D fishing game** for the browser, currently **in development**. The fishing simulation is finished and tested, covering casting, bites, line tension, and fish fights.\n\nThe **playable version is the next stage**, so there is no demo yet.",
+      "A **mobile-first 3D fishing game** set at Greenwood Lake, **playable in the browser**. Cast a line, wait for a bite, and fight larger fish while managing **line tension, distance, and stamina**. There are **20 species** to discover and record in a journal, with coins and experience to earn for equipment upgrades.\n\nTo play the demo, press and hold the **Hold to cast** button, then release it. When a fish bites, press **Strike**. Progress is saved in your browser, with **no account needed**.\n\nThe demo is an **early playtest** and the game is still in development, so it includes features that are not in the main branch on GitHub yet.",
     techStack: [
       "TypeScript",
       "Three.js",
       "WebGL 2",
+      "Web Audio",
+      "IndexedDB",
       "Vite",
       "Vitest",
       "Playwright",
     ],
     githubUrl: "https://github.com/CallumWilkinson/fishing-game",
+    liveDemoUrl:
+      "https://greenwood-lake-fishing-demo.promisingflounder2048.chatgpt.site",
     imageUrl: "/images/fishing-game.png",
-    imageAlt: "Greenwood Lake scene from the fishing game",
+    imageAlt: "Fish biting at Greenwood Lake in the fishing game",
     engineeringNotes: [
       "Keeps the **simulation separate from rendering**, so the same inputs always produce the same result.",
       "Animates the lake through a **dawn, day, dusk, and night cycle**, with optional water, wind, and bird sounds **generated in code** instead of recorded.",
