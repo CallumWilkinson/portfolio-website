@@ -108,7 +108,7 @@ export const projects: PortfolioProject[] = [
     liveDemoUrl:
       "https://greenwood-lake-fishing-demo.promisingflounder2048.chatgpt.site",
     imageUrl: "/images/fishing-game.png",
-    imageAlt: "Greenwood Lake scene from the fishing game",
+    imageAlt: "Fish biting at Greenwood Lake in the fishing game",
     engineeringNotes: [
       "Keeps the **simulation separate from rendering**, so the same inputs always produce the same result.",
       "Animates the lake through a **dawn, day, dusk, and night cycle**, with optional water, wind, and bird sounds **generated in code** instead of recorded.",
